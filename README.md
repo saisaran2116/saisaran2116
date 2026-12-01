@@ -2,7 +2,7 @@
 
 <samp><strong>SDE Intern</strong> · Web & mobile · B.Tech CSE, SRM University–AP (2024–2028)</samp>
 
-<samp>Two things I’ve built for fellow students are a campus event calendar and a CGPA tracker. I also work on voice interfaces. At Omnitrix, my teammate and I built a prototype that lets someone upload a medical report, read a summary, and ask a follow-up question out loud.</samp>
+<samp>Two things I’ve built for fellow students are a campus event calendar and a CGPA tracker. I also work on voice interfaces. At Omnitrix, my teammate and I built a prototype that lets someone upload a medical report, read a summary, and ask a follow-up question out loud..</samp>
 
 <samp><a href="#projects">Built Between Classes</a> · <a href="#experience">My Intern Notebook</a> · <a href="#tech-stack">Inside My Dev Kit</a> · <a href="#hackathons">Before the Buzzer</a> · <a href="#connect">My Inbox Is Open</a></samp>
 
