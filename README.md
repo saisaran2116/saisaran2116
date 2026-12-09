@@ -1,4 +1,4 @@
-# <img src="./assets/type/profile.svg" width="389" alt="Gaddanti Sai Saran">
+# ![Gaddanti Sai Saran — falling autumn leaves](./assets/falling-leaves.gif)
 
 <samp><strong>SDE Intern</strong> · Web & mobile · B.Tech CSE, SRM University–AP (2024–2028)</samp>
 
