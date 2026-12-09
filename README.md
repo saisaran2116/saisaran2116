@@ -105,3 +105,11 @@
 <samp><a href="mailto:gaddantisaisaran@gmail.com?subject=Project%20collaboration">Discuss a project</a> · <a href="mailto:gaddantisaisaran@gmail.com?subject=Internship%20opportunity">Discuss an internship</a></samp>
 
 </details>
+
+---
+
+![Thanks for stopping by — falling autumn leaves](./assets/falling-leaves-footer.gif)
+
+<p align="center">
+  <samp><a href="mailto:gaddantisaisaran@gmail.com">Say hello</a> · <a href="https://www.linkedin.com/in/sai-saran-gaddanti/">LinkedIn</a> · <a href="#top">Back to top ↑</a></samp>
+</p>
