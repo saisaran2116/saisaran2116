@@ -8,7 +8,7 @@
 
 <a name="projects"></a>
 
-## <img src="./assets/type/projects.svg" width="329" alt="Built Between Classes">
+## <img src="./assets/type/projects.svg" width="329" alt="Built Between Classes..">
 
 | <samp>Build</samp> | <samp>What it does</samp> | <samp>Links</samp> |
 | --- | --- | --- |
